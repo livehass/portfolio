@@ -1,0 +1,3 @@
+[submodule "themes/folioleaf"]
+	path = themes/folioleaf
+	url = https://github.com/livehass/Folioleaf.git

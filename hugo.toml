@@ -9,12 +9,14 @@ disableKinds = ["taxonomy", "term", "RSS"]
 name = "Jorge Felipe"
 role = "Software Developer | Java & Backend Development"
 location = "São Paulo, Brazil"
-bio = "I build practical software, contribute to open-source projects, and enjoy solving problems across backend development, web technologies, and hardware integration. My background includes Systems Analysis and Development and full-stack Java training."
+bio = "I build practical software, contribute to open-source projects, and enjoy solving problems across backend development, web technologies, and hardware integration. My background includes Systems Analysis and Development and full-stack Java."
 description = "Jorge Felipe's software development portfolio, featuring open-source projects, Java applications, web development, and hardware integration."
-skills = ["Java", "Spring Boot", "C#", ".NET", "JavaScript", "TypeScript", "React", "SQL", "PostgreSQL", "Git", "GitHub Actions", "Hugo"]
+skills = ["Java", "Spring Boot", "C#", ".NET", "JavaScript", "TypeScript", "React", "SQL", "PostgreSQL", "Git", "NeoForge", "Tailwind"]
 showThemeToggle = true
 showThemeCredit = true
 projectLimit = 0
+socialImage = "images/social-card.png"
+socialImageAlt = "Jorge Felipe — Software Developer"
 
 [[params.socials]]
 name = "GitHub"
