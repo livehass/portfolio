@@ -1,0 +1,27 @@
+baseURL = "https://jorgefelipe.info/"
+title = "Jorge Felipe"
+locale = "en-US"
+defaultContentLanguage = "en"
+theme = "folioleaf"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+name = "Jorge Felipe"
+role = "Software Developer | Java & Backend Development"
+location = "São Paulo, Brazil"
+bio = "I build practical software, contribute to open-source projects, and enjoy solving problems across backend development, web technologies, and hardware integration. My background includes Systems Analysis and Development and full-stack Java training."
+description = "Jorge Felipe's software development portfolio, featuring open-source projects, Java applications, web development, and hardware integration."
+skills = ["Java", "Spring Boot", "C#", ".NET", "JavaScript", "TypeScript", "React", "SQL", "PostgreSQL", "Git", "GitHub Actions", "Hugo"]
+showThemeToggle = true
+showThemeCredit = true
+projectLimit = 0
+
+[[params.socials]]
+name = "GitHub"
+icon = "github"
+url = "https://github.com/livehass"
+
+[[params.socials]]
+name = "LinkedIn"
+icon = "linkedin"
+url = "https://www.linkedin.com/in/felipesiper/"
