@@ -15,6 +15,8 @@ skills = ["Java", "Spring Boot", "C#", ".NET", "JavaScript", "TypeScript", "Reac
 showThemeToggle = true
 showThemeCredit = true
 projectLimit = 0
+socialImage = "images/social-card.png"
+socialImageAlt = "Jorge Felipe — Software Developer"
 
 [[params.socials]]
 name = "GitHub"
