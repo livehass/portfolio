@@ -1,64 +1,27 @@
-baseURL = "https://jorgefelipe.info"
-languageCode = 'en-us'
-title = 'Jorge Felipe'
-theme = 'hugo-noir'
+baseURL = "https://jorgefelipe.info/"
+title = "Jorge Felipe"
+locale = "en-US"
 defaultContentLanguage = "en"
-defaultContentLanguageInSubdir = false
-
-# URL handling
-relativeURLs = true
-canonifyURLs = true
-
-# Taxonomy configuration
-[taxonomies]
-  category = "categories"
-  tag = "tags"
-
-[markup.highlight]
-style = "dracula"
+theme = "folioleaf"
+disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
 name = "Jorge Felipe"
-location = "São paulo, Brazil"
-description = "Full-stack software engineer focused on developing scalable web applications and supporting open-source initiatives. Currently expanding my expertise in back-end technologies and studying COBOL."
-# profile_image = "/images/profile.jpg"
-discord = ""
-github = "https://github.com/livehass"
-github_username = "livehass"
-# email = ""
-# twitter = ""
-# twitter_username = ""
-# medium = ""
-# linkedin = "https://www.linkedin.com/in/felipesiper/"
-# linkedin_username = "felipesiper"
-# instagram = ""
-# leetcode = ""
-# leetcode_username = ""
-# monkeytype = ""
-# monkeytype_username = ""
-# kaggle = ""
-# kaggle_username = ""
+role = "Software Developer | Java & Backend Development"
+location = "São Paulo, Brazil"
+bio = "I build practical software, contribute to open-source projects, and enjoy solving problems across backend development, web technologies, and hardware integration. My background includes Systems Analysis and Development and full-stack Java training."
+description = "Jorge Felipe's software development portfolio, featuring open-source projects, Java applications, web development, and hardware integration."
+skills = ["Java", "Spring Boot", "C#", ".NET", "JavaScript", "TypeScript", "React", "SQL", "PostgreSQL", "Git", "GitHub Actions", "Hugo"]
+showThemeToggle = true
+showThemeCredit = true
+projectLimit = 0
 
-[menu]
-  [[menu.main]]
-    name = "About"
-    url = "/about/"
-    weight = 1
-  [[menu.main]]
-    name = "Work"
-    url = "/work/"
-    weight = 2
-  [[menu.main]]
-    name = "Projects"
-    url = "/projects/"
-    weight = 3
-  [[menu.main]]
-    name = "Blog"
-    url = "/blog/"
-    weight = 4
-  [[menu.main]]
-    name = "Contact"
-    url = "/contact/"
-    weight = 5
+[[params.socials]]
+name = "GitHub"
+icon = "github"
+url = "https://github.com/livehass"
 
-    
+[[params.socials]]
+name = "LinkedIn"
+icon = "linkedin"
+url = "https://www.linkedin.com/in/felipesiper/"

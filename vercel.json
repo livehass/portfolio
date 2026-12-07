@@ -1,8 +1,7 @@
 {
-  "version": 2,
-  "buildCommand": "git submodule update --init --recursive && hugo",
-  "outputDirectory": "public",
-  "env": {
-    "HUGO_VERSION": "0.147.2"
-  }
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "hugo",
+  "installCommand": "",
+  "buildCommand": "bash build.sh",
+  "outputDirectory": "public"
 }

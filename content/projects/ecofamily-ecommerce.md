@@ -1,21 +1,19 @@
----
-title: "Ecofamily E-commerce"
-date: 2025-10-28
-description: "A digital e-commerce platform dedicated to selling healthy foods and fostering a growth-oriented community. Contributed as part of Generation.org bootcamp."
-image: "/images/projects/5.png"
-link: ""
-repo: "https://github.com/Generation-ecoFamily"
-tech:
-  - "Java"
-  - "SpringBoot"
-  - "Maven"
-  - "React"
-  - "TypeScript"
----
++++
+title = "Ecofamily E-commerce"
+description = "A collaborative full-stack e-commerce project developed during the Generation Brasil Java bootcamp, focused on healthy food products."
+weight = 40
+stack = ["Java", "Spring Boot", "Maven", "React", "TypeScript"]
+repository = "https://github.com/livehass/ecofamily"
+draft = false
++++
 
-An e-commerce platform focused on healthy food products. My contribution included both front-end and back-end tasks during a collaborative bootcamp project.
+Ecofamily was a collaborative bootcamp project centered on an e-commerce platform for healthy food products. I contributed to both front-end and back-end development as part of the team.
 
-## Highlights
+## Engineering highlights
 
-- Typical e-commerce features: product listing, cart flow, and orders.
-- Built with a mixed stack and collaborative development practices.
+- Spring Boot API with product and category controllers.
+- Java domain modeling and Maven build configuration.
+- A separate front-end application using React and TypeScript.
+- Collaborative development and version control.
+
+[Front-end repository](https://github.com/livehass/ecofamily-front)
